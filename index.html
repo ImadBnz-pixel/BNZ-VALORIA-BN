@@ -1,0 +1,61 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>Valoria Community</title>
+<meta name="claude:search" content="Arabic landing page for Valoria Community, a Discord community for gaming and chatting. Visitors can join, pick a random activity, read the rules and see the owners. Black and white cube-logo style.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="bg" aria-hidden="true"></div>
+<div class="w">
+
+
+<nav><b>VL</b><a href="#about">عن المجتمع</a><a href="#play">وش نلعب؟</a><a href="#games">الألعاب</a><a href="#rules">القوانين</a><a href="#team">الإدارة</a><button class="btn o" id="music" type="button" aria-pressed="false">🎵 RELAXING</button></nav>
+
+
+<header class="hero"><div><h1 dir="ltr" style="text-align:right">Valoria Community</h1>
+<p>مكانك في ديسكورد للألعاب والسوالف وقضاء وقت ممتع. ادخل، عرّف بنفسك، ولقّ لك فريق.</p>
+<div class="row"><a class="btn" href="https://discord.gg/CjMySypRx" target="_blank" rel="noopener">انضم للسيرفر</a><button class="btn o" id="copy">انسخ رابط الدعوة</button></div>
+<p id="msg" role="status"></p></div><img class="logo" src="logo.png" alt="شعار Valoria"></header>
+
+
+<section id="about"><h2>وش تلقى عندنا</h2><div class="g">
+<div class="t"><h3>ألعاب</h3><p>دوّر على ناس تلعب معهم بدل ما تلعب لحالك.</p></div>
+<div class="t"><h3>سوالف</h3><p>دردشة وكلام في أي وقت، سواء يومك حلو أو طفشان.</p></div>
+<div class="t"><h3>متعة</h3><p>وقت خفيف وضحك وتعارف مع أعضاء المجتمع.</p></div></div></section>
+
+
+<section id="play"><h2>وش نلعب اليوم؟</h2><div class="pick"><p>اكتب ألعابكم، كل لعبة في سطر، وخل الحظ يقرر.</p>
+<textarea id="list" rows="5" aria-label="قائمة الألعاب">Valorant
+Minecraft
+Fortnite
+Roblox
+Among Us</textarea><div id="res" aria-live="polite">؟</div><button class="btn" id="spin">اختر لي لعبة</button></div></section>
+
+<!-- ===== BNZ ===== -->
+
+
+<section id="games"><h2>ألعاب خفيفة</h2><div class="g">
+  <div class="pick"><h3>إكس أو</h3><p id="xoMsg" role="status"></p><div id="xo" dir="ltr"></div><button class="btn" id="xoNew">جولة جديدة</button></div>
+  <div class="pick"><h3>لعبة الذاكرة</h3><p id="memMsg" role="status"></p><div id="mem"></div><button class="btn" id="memNew">ابدأ من جديد</button></div>
+  <div class="pick"><h3>سرعة ردة الفعل</h3><p>اضغط المربع، وانتظر كلمة «الآن» ثم اضغط بسرعة.</p><button id="react">ابدأ</button><p id="best" role="status"></p></div>
+</div></section>
+
+
+<section id="rules"><h2>القوانين</h2><ol><li>احترم الجميع، وما فيه سب أو تنمر أو عنصرية.</li><li>ممنوع السبام والإعلانات بدون إذن الإدارة.</li><li>لا تنشر معلوماتك الخاصة أو معلومات غيرك.</li><li>ممنوع المحتوى غير اللائق.</li><li>استخدم كل قناة لغرضها، واسمع كلام الإدارة.</li></ol></section>
+
+
+<section id="team" class="team"><h2>الإدارة</h2><div class="g">
+  <a class="person" href="https://discord.com/users/1107324396307218514" target="_blank" rel="noopener"><h3 dir="ltr">Bnz</h3><p>Owner، مالك المجتمع</p><p>اضغط لفتح حسابه</p></a>
+  <a class="person" href="https://discord.com/users/1579455235473285338" target="_blank" rel="noopener"><h3 dir="ltr">Ans</h3><p>Co-Owner، المالك المشارك</p><p>اضغط لفتح حسابه</p></a>
+  <a class="person" href="https://discord.com/users/1275865794021949570" target="_blank" rel="noopener"><h3 dir="ltr">BNH</h3><p>Co-Owner، المالك المشارك</p><p>اضغط لفتح حسابه</p></a></div></section>
+
+
+<section><h2>أسئلة شائعة</h2>
+<details><summary>كيف أنضم؟</summary><p>اضغط «انضم للسيرفر»، وإذا ما عندك حساب ديسكورد سوِّ واحد أولاً.</p></details>
+<details><summary>وش أسوي أول ما أدخل؟</summary><p>اقرأ القوانين، سلّم على الموجودين، واسأل مين يبي يلعب.</p></details>
+<details><summary>عندي مشكلة مع عضو، وش أسوي؟</summary><p>لا ترد بإساءة، وكلّم أحد من الإدارة على الخاص.</p></details></section>
+
+
+<footer><img class="logo" id="l2" alt=""><p dir="ltr">Valoria Community</p><a class="btn" href="https://discord.gg/CjMySypRx" target="_blank" rel="noopener">انضم الآن</a></footer></div>
+<script src="script.js"></script>
+<script src="games.js"></script>
+<script src="sound.js"></script></body></html>
